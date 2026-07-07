@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekomendasi Wisata - Jelajah Selatan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body data-root="../">
+  <a href="#konten" class="skip-link">Lompat ke konten</a>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">🧭</span>
+        <span>Jelajah Selatan
+          <span class="brand-sub">Portal Wisata Aceh Selatan</span>
+        </span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="daftar.html">Daftar Wisata</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="form.html">Rekomendasi</a></li>
+          <li><a href="tentang.html">Tentang Kami</a></li>
+        </ul>
+        <button class="dark-toggle" aria-label="Ganti mode gelap/terang">🌙</button>
+        <button class="nav-toggle" aria-label="Buka menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten" class="container section">
+    <div class="section-head">
+      <div>
+        <h1>Rekomendasikan Destinasi Wisata</h1>
+        <p>Tahu tempat wisata menarik di Aceh Selatan yang belum ada di katalog kami? Kirimkan rekomendasimu di sini.</p>
+      </div>
+    </div>
+
+    <form class="form-card" id="form-rekomendasi" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label for="nama-pengirim">Nama Pengirim <span aria-hidden="true">*</span></label>
+          <input type="text" id="nama-pengirim" placeholder="Nama lengkap Anda" />
+          <p class="error-text" id="error-nama-pengirim"></p>
+        </div>
+
+        <div class="field">
+          <label for="nama-wisata">Nama Wisata <span aria-hidden="true">*</span></label>
+          <input type="text" id="nama-wisata" placeholder="Contoh: Pantai Pasir Putih" />
+          <p class="error-text" id="error-nama-wisata"></p>
+        </div>
+
+        <div class="field">
+          <label for="kategori-wisata">Kategori Wisata <span aria-hidden="true">*</span></label>
+          <select id="kategori-wisata">
+            <option value="">Pilih kategori</option>
+            <option value="Pantai">Pantai</option>
+            <option value="Alam">Alam</option>
+            <option value="Sejarah">Sejarah</option>
+            <option value="Kuliner">Kuliner</option>
+          </select>
+          <p class="error-text" id="error-kategori-wisata"></p>
+        </div>
+
+        <div class="field">
+          <label for="lokasi-wisata">Lokasi <span aria-hidden="true">*</span></label>
+          <input type="text" id="lokasi-wisata" placeholder="Contoh: Kecamatan, Aceh Selatan" />
+          <p class="error-text" id="error-lokasi-wisata"></p>
+        </div>
+
+        <div class="field">
+          <label for="deskripsi">Deskripsi Singkat <span aria-hidden="true">*</span></label>
+          <textarea id="deskripsi" rows="4" placeholder="Ceritakan keunikan tempat wisata ini (minimal 20 karakter)"></textarea>
+          <p class="char-count" id="char-count">0 / 20 karakter minimum</p>
+          <p class="error-text" id="error-deskripsi"></p>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="justify-self:start;">Kirim Rekomendasi</button>
+      </div>
+    </form>
+
+    <div class="confirmation" id="confirmation-box">
+      <h3>✅ Rekomendasi Terkirim</h3>
+      <p>Terima kasih! Rekomendasi wisata berikut telah kami catat:</p>
+      <dl>
+        <dt>Nama Pengirim</dt><dd id="conf-nama"></dd>
+        <dt>Nama Wisata</dt><dd id="conf-wisata"></dd>
+        <dt>Kategori</dt><dd id="conf-kategori"></dd>
+        <dt>Lokasi</dt><dd id="conf-lokasi"></dd>
+        <dt>Deskripsi</dt><dd id="conf-deskripsi"></dd>
+      </dl>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>🧭 Jelajah Selatan</h4>
+        <p style="max-width:320px; font-size:0.9rem;">
+          Portal informasi wisata lokal Aceh Selatan. Proyek akademik mata kuliah
+          Pemrograman Web 1 — Politeknik Aceh Selatan.
+        </p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="daftar.html">Daftar Wisata</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="form.html">Rekomendasi</a></li>
+          <li><a href="tentang.html">Tentang Kami</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kelompok 5</h4>
+        <ul>
+          <li>Program Studi Teknik Informatika</li>
+          <li>Politeknik Aceh Selatan</li>
+          <li>2026</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Kelompok 5 — Mini Project Pemrograman Web 1</div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
