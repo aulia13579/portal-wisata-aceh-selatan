@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "namaWisata": "Pantai Sawang Biduk Buruak",
+    "kategori": "Pantai",
+    "lokasi": "Kecamatan Labuhanhaji, Kabupaten Aceh Selatan",
+    "hargaTiket": 10000,
+    "jamBuka": "07:00 - 18:00",
+    "status": "Buka",
+    "populer": true,
+    "ikon": "🏖️",
+    "deskripsi": "Pantai berpasir putih dengan air laut yang tenang, cocok untuk bersantai bersama keluarga dan menikmati matahari terbenam.",
+    "gambar": "assets/img/wisata/pantai-sawang-biduk-buruak-1.jpg",
+    "galeri": [
+      "assets/img/wisata/pantai-sawang-biduk-buruak-1.jpg",
+      "assets/img/wisata/pantai-sawang-biduk-buruak-2.jpg",
+      "assets/img/wisata/pantai-sawang-biduk-buruak-3.jpg",
+      "assets/img/wisata/pantai-sawang-biduk-buruak-4.jpg"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 2,
+    "namaWisata": "Air Terjun Lubuk Pusaka",
+    "kategori": "Alam",
+    "lokasi": "Kluet Utara, Aceh Selatan",
+    "hargaTiket": 15000,
+    "jamBuka": "08:00 - 17:00",
+    "status": "Buka",
+    "populer": true,
+    "ikon": "🌿",
+    "deskripsi": "Air terjun bertingkat yang dikelilingi hutan tropis, menawarkan udara sejuk dan kolam alami untuk berenang.",
+    "gambar": "assets/img/wisata/air-terjun-lubuk-pusaka-1.jpg",
+    "galeri": [
+      "assets/img/wisata/air-terjun-lubuk-pusaka-1.jpg",
+      "assets/img/wisata/air-terjun-lubuk-pusaka-2.jpg",
+      "assets/img/wisata/air-terjun-lubuk-pusaka-3.jpg",
+      "assets/img/wisata/air-terjun-lubuk-pusaka-4.jpg"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "namaWisata": "Benteng Kuta Batee",
+    "kategori": "Sejarah",
+    "lokasi": "Tapaktuan, Aceh Selatan",
+    "hargaTiket": 5000,
+    "jamBuka": "08:00 - 16:00",
+    "status": "Buka",
+    "populer": false,
+    "ikon": "🏛️",
+    "deskripsi": "Peninggalan benteng pertahanan masa penjajahan yang menjadi saksi sejarah perjuangan masyarakat Aceh Selatan.",
+    "gambar": "assets/img/wisata/benteng-kuta-batee-2.jpg",
+    "galeri": [
+      "assets/img/wisata/benteng-kuta-batee-2.jpg",
+      "assets/img/wisata/benteng-kuta-batee-1.jpg",
+      "assets/img/wisata/benteng-kuta-batee-3.jpg",
+      "assets/img/wisata/benteng-kuta-batee-4.jpg"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 4,
+    "namaWisata": "Sentra Kuliner Tapaktuan",
+    "kategori": "Kuliner",
+    "lokasi": "Tapaktuan, Aceh Selatan",
+    "hargaTiket": 0,
+    "jamBuka": "16:00 - 22:00",
+    "status": "Buka",
+    "populer": true,
+    "ikon": "🍜",
+    "deskripsi": "Pusat jajanan malam dengan berbagai hidangan khas Aceh Selatan seperti gulai ikan dan sate matang.",
+    "gambar": "assets/img/wisata/sentra-kuliner-tapaktuan-4.jpg",
+    "galeri": [
+      "assets/img/wisata/sentra-kuliner-tapaktuan-4.jpg",
+      "assets/img/wisata/sentra-kuliner-tapaktuan-1.jpg",
+      "assets/img/wisata/sentra-kuliner-tapaktuan-2.jpg",
+      "assets/img/wisata/sentra-kuliner-tapaktuan-3.jpg"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 5,
+    "namaWisata": "Puncak Kupula",
+    "kategori": "Alam",
+    "lokasi": "Kota Bahagia, Aceh Selatan",
+    "hargaTiket": 10000,
+    "jamBuka": "06:00 - 18:00",
+    "status": "Tutup",
+    "populer": false,
+    "ikon": "⛰️",
+    "deskripsi": "Area perbukitan dengan pemandangan laut lepas dari ketinggian, sedang ditutup sementara untuk perbaikan jalur pendakian.",
+    "gambar": "assets/img/wisata/puncak-kupula-4.jpg",
+    "galeri": [
+      "assets/img/wisata/puncak-kupula-4.jpg",
+      "assets/img/wisata/puncak-kupula-3.jpg",
+      "assets/img/wisata/puncak-kupula-2.jpg",
+      "assets/img/wisata/puncak-kupula-1.jpg"
+    ],
+    "rating": 3.9,
+    "statusOverride": "Tutup"
+  },
+  {
+    "id": 6,
+    "namaWisata": "Tapak Tuan Tapa",
+    "kategori": "Sejarah",
+    "lokasi": "Tapaktuan, Aceh Selatan",
+    "hargaTiket": 0,
+    "jamBuka": "07:00 - 18:00",
+    "status": "Buka",
+    "populer": true,
+    "ikon": "🦶",
+    "deskripsi": "Cekungan batu raksasa berbentuk telapak kaki di tepi laut, dipercaya masyarakat setempat sebagai jejak kaki Tuan Tapa dan menjadi asal-usul nama Tapaktuan.",
+    "gambar": "assets/img/wisata/tapak-tuan-tapa-4.jpg",
+    "galeri": [
+      "assets/img/wisata/tapak-tuan-tapa-4.jpg",
+      "assets/img/wisata/tapak-tuan-tapa-2.jpg",
+      "assets/img/wisata/tapak-tuan-tapa-1.jpg",
+      "assets/img/wisata/tapak-tuan-tapa-3.jpg"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 7,
+    "namaWisata": "Makam Tuan Tapa",
+    "kategori": "Sejarah",
+    "lokasi": "Tapaktuan, Aceh Selatan",
+    "hargaTiket": 0,
+    "jamBuka": "08:00 - 17:00",
+    "status": "Buka",
+    "populer": false,
+    "ikon": "🕌",
+    "deskripsi": "Situs ziarah bersejarah yang berkaitan dengan legenda asal usul nama Tapaktuan bagi masyarakat setempat.",
+    "gambar": "assets/img/wisata/makam-tuan-tapa-2.jpg",
+    "galeri": [
+      "assets/img/wisata/makam-tuan-tapa-2.jpg",
+      "assets/img/wisata/makam-tuan-tapa-4.jpg",
+      "assets/img/wisata/makam-tuan-tapa-1.jpg",
+      "assets/img/wisata/makam-tuan-tapa-3.jpg"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 8,
+    "namaWisata": "Bintang Coffee",
+    "kategori": "Kuliner",
+    "lokasi": "Meukek, Aceh Selatan",
+    "hargaTiket": 0,
+    "jamBuka": "09:00 - 21:00",
+    "status": "Buka",
+    "populer": true,
+    "ikon": "☕",
+    "deskripsi": "Kedai kopi kekinian dengan pemandangan pantai Meukek, populer di kalangan warga lokal dan wisatawan sebagai tempat bersantai sambil menikmati panorama laut.",
+    "gambar": "assets/img/wisata/bintang-coffee-2.jpg",
+    "galeri": [
+      "assets/img/wisata/bintang-coffee-2.jpg",
+      "assets/img/wisata/bintang-coffee-3.jpg",
+      "assets/img/wisata/bintang-coffee-1.jpg",
+      "assets/img/wisata/bintang-coffee-4.jpg"
+    ],
+    "rating": 4.3
+  }
+]
