@@ -1,0 +1,16 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Node (jika menggunakan tooling tambahan)
+node_modules/
+npm-debug.log
+
+# Lain-lain
+*.log
+.env
