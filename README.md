@@ -99,4 +99,4 @@ portal-wisata-aceh-selatan/
 
 ---
 
-© 2026 Kelompok 5 — Mini Project Pemrograman Web 1, Politeknik Aceh Selatan
+© 2026 Kelompok 5 — Mini Project Pemrograman Web 1, Politeknik Aceh Selatan.
